@@ -1,0 +1,20 @@
+{
+  "name": "qprocess",
+  "package": "qprocess",
+  "version": "1.0.0",
+  "title": "مكتبة qprocess — مكتبة qprocess للغة APL للغة APL",
+  "description": "مكتبة qprocess للغة APL. كلمات عربية للغة APL تلف حزمة qprocess.",
+  "entry": "qprocess_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qprocess"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qprocess"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qprocess"
+}
